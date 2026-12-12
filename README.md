@@ -10,9 +10,8 @@ A make.fun bounty entry: one line, the funniest excuse for being late.
 
 `main.ts` writes the excuse to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR`
 (falling back to an `out/` folder beside the script when the variable is unset).
-The excuse is a single line of 113 characters: an IKEA manager handed the
-speaker a yellow vest, and four kitchens later "Bjorn" had to witness a
-wedding.
+The excuse is a single line of 110 characters: mistaken for the eulogist, the
+speaker inherits the widow's notes, whose first page forbids mentioning Debra.
 
 ## Run
 

@@ -1,8 +1,8 @@
-// The Funniest One-Line Excuse for Being Late
+// The Funniest One-Line Excuse for Being Late — revision 2
 // Writes exactly one line (max 120 characters) to entry.txt in the output directory.
-// The excuse traps the speaker in an irreversible social role: handed a
-// yellow vest at IKEA, he sells four kitchens as "Bjorn" and ends up having
-// to witness a wedding.
+// The excuse traps the speaker in an irreversible social role and lands a
+// second laugh inside the mechanism: mistaken for the eulogist, he inherits
+// the widow's notes, whose first page forbids mentioning Debra.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -11,7 +11,7 @@ import { fileURLToPath } from "node:url";
 const scriptDir = fileURLToPath(new URL(".", import.meta.url));
 
 const excuse =
-  "Sorry I'm late — an IKEA manager handed me a yellow vest, and four kitchens later Bjorn had to witness a wedding.";
+  "Sorry I'm late — mistaken for the eulogist, I got the widow's notes: page one just said 'Don't mention Debra.'";
 
 function outputDirectory(): string {
   const fromEnv = process.env.MAKEFUN_OUTPUT_DIR;
